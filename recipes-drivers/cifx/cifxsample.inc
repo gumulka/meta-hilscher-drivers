@@ -13,7 +13,7 @@ GROUPADD_PARAM:${PN} = "-r cifx"
 
 EXTRA_OECMAKE = "-DCMAKE_INSTALL_PREFIX=/opt/cifx/demo/"
 
-DEPENDS="libcifx libpciaccess libnl"
+DEPENDS = "libcifx libpciaccess libnl"
 
 do_install:append() {
   chgrp -R cifx ${D}/opt/cifx
