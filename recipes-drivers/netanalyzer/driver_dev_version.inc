@@ -5,4 +5,3 @@ SRCREV = "${AUTOREV}"
 
 PV = "dev+git${SRCPV}"
 
-S = "${WORKDIR}/git"
